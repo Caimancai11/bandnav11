@@ -1,0 +1,6 @@
+{
+  "name": "BandNav 11 — Google Maps y Notificaciones para Xiaomi Smart Band 11",
+  "description": "Aplicación puente para enviar indicaciones paso a paso de Google Maps y notificaciones personalizadas directamente a tu Xiaomi Smart Band 11 mediante Bluetooth BLE.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
